@@ -6,21 +6,51 @@
 
 | Total Problems | Topics |
 |---|---|
-| 1 | 1 |
+| 3 | 5 |
 
 ---
 
 ## 📂 Topic-Wise Problems
 
-- [number theory](#number-theory) (1)
+- [brute force](#brute-force) (1)
+- [constructive algorithms](#constructive-algorithms) (1)
+- [implementation](#implementation) (1)
+- [math](#math) (2)
+- [number theory](#number-theory) (2)
 
 ---
+
+### brute force
+
+| # | Problem | Difficulty | Solution |
+|---|---------|------------|----------|
+| 1617B | [GCD Problem](https://codeforces.com/contest/1617/problem/B) | 900 | [C++20 (GCC 13-64)](https://github.com/JANAKIRAM218/Codeforces-Solutions/blob/HEAD/1617/B%20-%20GCD%20Problem/solution.cpp) |
+
+### constructive algorithms
+
+| # | Problem | Difficulty | Solution |
+|---|---------|------------|----------|
+| 1617B | [GCD Problem](https://codeforces.com/contest/1617/problem/B) | 900 | [C++20 (GCC 13-64)](https://github.com/JANAKIRAM218/Codeforces-Solutions/blob/HEAD/1617/B%20-%20GCD%20Problem/solution.cpp) |
+
+### implementation
+
+| # | Problem | Difficulty | Solution |
+|---|---------|------------|----------|
+| 1714A | [Everyone Loves to Sleep](https://codeforces.com/contest/1714/problem/A) | 900 | [C++20 (GCC 13-64)](https://github.com/JANAKIRAM218/Codeforces-Solutions/blob/HEAD/1714/A%20-%20Everyone%20Loves%20to%20Sleep/solution.cpp) |
+
+### math
+
+| # | Problem | Difficulty | Solution |
+|---|---------|------------|----------|
+| 1617B | [GCD Problem](https://codeforces.com/contest/1617/problem/B) | 900 | [C++20 (GCC 13-64)](https://github.com/JANAKIRAM218/Codeforces-Solutions/blob/HEAD/1617/B%20-%20GCD%20Problem/solution.cpp) |
+| 1714A | [Everyone Loves to Sleep](https://codeforces.com/contest/1714/problem/A) | 900 | [C++20 (GCC 13-64)](https://github.com/JANAKIRAM218/Codeforces-Solutions/blob/HEAD/1714/A%20-%20Everyone%20Loves%20to%20Sleep/solution.cpp) |
 
 ### number theory
 
 | # | Problem | Difficulty | Solution |
 |---|---------|------------|----------|
 | 235A | [LCM Challenge](https://codeforces.com/contest/235/problem/A) | 1600 | [C++20 (GCC 13-64)](https://github.com/JANAKIRAM218/Codeforces-Solutions/blob/HEAD/235/A%20-%20LCM%20Challenge/solution.cpp) |
+| 1617B | [GCD Problem](https://codeforces.com/contest/1617/problem/B) | 900 | [C++20 (GCC 13-64)](https://github.com/JANAKIRAM218/Codeforces-Solutions/blob/HEAD/1617/B%20-%20GCD%20Problem/solution.cpp) |
 
 ---
 
