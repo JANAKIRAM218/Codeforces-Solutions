@@ -6,18 +6,19 @@
 
 | Total Problems | Topics |
 |---|---|
-| 9 | 6 |
+| 11 | 7 |
 
 ---
 
 ## 📂 Topic-Wise Problems
 
 - [brute force](#brute-force) (3)
-- [constructive algorithms](#constructive-algorithms) (1)
-- [implementation](#implementation) (6)
-- [math](#math) (5)
+- [constructive algorithms](#constructive-algorithms) (2)
+- [greedy](#greedy) (1)
+- [implementation](#implementation) (7)
+- [math](#math) (6)
 - [number theory](#number-theory) (5)
-- [strings](#strings) (2)
+- [strings](#strings) (3)
 
 ---
 
@@ -34,6 +35,13 @@
 | # | Problem | Difficulty | Solution |
 |---|---------|------------|----------|
 | 1617B | [GCD Problem](https://codeforces.com/contest/1617/problem/B) | 900 | [C++20 (GCC 13-64)](https://github.com/JANAKIRAM218/Codeforces-Solutions/blob/HEAD/1617/B%20-%20GCD%20Problem/solution.cpp) |
+| 2134A | [Painting With Two Colors](https://codeforces.com/contest/2134/problem/A) | 800 | [C++23 (GCC 14-64, msys2)](https://github.com/JANAKIRAM218/Codeforces-Solutions/blob/HEAD/2134/A%20-%20Painting%20With%20Two%20Colors/solution.cpp) |
+
+### greedy
+
+| # | Problem | Difficulty | Solution |
+|---|---------|------------|----------|
+| 1805B | [The String Has a Target](https://codeforces.com/contest/1805/problem/B) | 800 | [C++23 (GCC 14-64, msys2)](https://github.com/JANAKIRAM218/Codeforces-Solutions/blob/HEAD/1805/B%20-%20The%20String%20Has%20a%20Target/solution.cpp) |
 
 ### implementation
 
@@ -45,6 +53,7 @@
 | 1933B | [Turtle Math: Fast Three Task](https://codeforces.com/contest/1933/problem/B) | 800 | [C++23 (GCC 14-64, msys2)](https://github.com/JANAKIRAM218/Codeforces-Solutions/blob/HEAD/1933/B%20-%20Turtle%20Math%3A%20Fast%20Three%20Task/solution.cpp) |
 | 2126A | [Only One Digit](https://codeforces.com/contest/2126/problem/A) | 800 | [C++23 (GCC 14-64, msys2)](https://github.com/JANAKIRAM218/Codeforces-Solutions/blob/HEAD/2126/A%20-%20Only%20One%20Digit/solution.cpp) |
 | 2132A | [Homework](https://codeforces.com/contest/2132/problem/A) | 800 | [C++23 (GCC 14-64, msys2)](https://github.com/JANAKIRAM218/Codeforces-Solutions/blob/HEAD/2132/A%20-%20Homework/solution.cpp) |
+| 2134A | [Painting With Two Colors](https://codeforces.com/contest/2134/problem/A) | 800 | [C++23 (GCC 14-64, msys2)](https://github.com/JANAKIRAM218/Codeforces-Solutions/blob/HEAD/2134/A%20-%20Painting%20With%20Two%20Colors/solution.cpp) |
 
 ### math
 
@@ -55,6 +64,7 @@
 | 1714A | [Everyone Loves to Sleep](https://codeforces.com/contest/1714/problem/A) | 900 | [C++20 (GCC 13-64)](https://github.com/JANAKIRAM218/Codeforces-Solutions/blob/HEAD/1714/A%20-%20Everyone%20Loves%20to%20Sleep/solution.cpp) |
 | 1933B | [Turtle Math: Fast Three Task](https://codeforces.com/contest/1933/problem/B) | 800 | [C++23 (GCC 14-64, msys2)](https://github.com/JANAKIRAM218/Codeforces-Solutions/blob/HEAD/1933/B%20-%20Turtle%20Math%3A%20Fast%20Three%20Task/solution.cpp) |
 | 2126A | [Only One Digit](https://codeforces.com/contest/2126/problem/A) | 800 | [C++23 (GCC 14-64, msys2)](https://github.com/JANAKIRAM218/Codeforces-Solutions/blob/HEAD/2126/A%20-%20Only%20One%20Digit/solution.cpp) |
+| 2134A | [Painting With Two Colors](https://codeforces.com/contest/2134/problem/A) | 800 | [C++23 (GCC 14-64, msys2)](https://github.com/JANAKIRAM218/Codeforces-Solutions/blob/HEAD/2134/A%20-%20Painting%20With%20Two%20Colors/solution.cpp) |
 
 ### number theory
 
@@ -71,6 +81,7 @@
 | # | Problem | Difficulty | Solution |
 |---|---------|------------|----------|
 | 118A | [String Task](https://codeforces.com/contest/118/problem/A) | 1000 | [Python 3](https://github.com/JANAKIRAM218/Codeforces-Solutions/blob/HEAD/118/A%20-%20String%20Task/solution.py) |
+| 1805B | [The String Has a Target](https://codeforces.com/contest/1805/problem/B) | 800 | [C++23 (GCC 14-64, msys2)](https://github.com/JANAKIRAM218/Codeforces-Solutions/blob/HEAD/1805/B%20-%20The%20String%20Has%20a%20Target/solution.cpp) |
 | 2132A | [Homework](https://codeforces.com/contest/2132/problem/A) | 800 | [C++23 (GCC 14-64, msys2)](https://github.com/JANAKIRAM218/Codeforces-Solutions/blob/HEAD/2132/A%20-%20Homework/solution.cpp) |
 
 ---
