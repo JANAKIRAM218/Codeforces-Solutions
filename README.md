@@ -6,18 +6,18 @@
 
 | Total Problems | Topics |
 |---|---|
-| 7 | 6 |
+| 9 | 6 |
 
 ---
 
 ## 📂 Topic-Wise Problems
 
-- [brute force](#brute-force) (2)
+- [brute force](#brute-force) (3)
 - [constructive algorithms](#constructive-algorithms) (1)
-- [implementation](#implementation) (4)
-- [math](#math) (4)
-- [number theory](#number-theory) (4)
-- [strings](#strings) (1)
+- [implementation](#implementation) (6)
+- [math](#math) (5)
+- [number theory](#number-theory) (5)
+- [strings](#strings) (2)
 
 ---
 
@@ -27,6 +27,7 @@
 |---|---------|------------|----------|
 | 1617B | [GCD Problem](https://codeforces.com/contest/1617/problem/B) | 900 | [C++20 (GCC 13-64)](https://github.com/JANAKIRAM218/Codeforces-Solutions/blob/HEAD/1617/B%20-%20GCD%20Problem/solution.cpp) |
 | 2126A | [Only One Digit](https://codeforces.com/contest/2126/problem/A) | 800 | [C++23 (GCC 14-64, msys2)](https://github.com/JANAKIRAM218/Codeforces-Solutions/blob/HEAD/2126/A%20-%20Only%20One%20Digit/solution.cpp) |
+| 2132A | [Homework](https://codeforces.com/contest/2132/problem/A) | 800 | [C++23 (GCC 14-64, msys2)](https://github.com/JANAKIRAM218/Codeforces-Solutions/blob/HEAD/2132/A%20-%20Homework/solution.cpp) |
 
 ### constructive algorithms
 
@@ -41,7 +42,9 @@
 | 118A | [String Task](https://codeforces.com/contest/118/problem/A) | 1000 | [Python 3](https://github.com/JANAKIRAM218/Codeforces-Solutions/blob/HEAD/118/A%20-%20String%20Task/solution.py) |
 | 742A | [Arpa’s hard exam and Mehrdad’s naive cheat](https://codeforces.com/contest/742/problem/A) | 1000 | [PyPy 3-64](https://github.com/JANAKIRAM218/Codeforces-Solutions/blob/HEAD/742/A%20-%20Arpa%E2%80%99s%20hard%20exam%20and%20Mehrdad%E2%80%99s%20naive%20cheat/solution.txt) |
 | 1714A | [Everyone Loves to Sleep](https://codeforces.com/contest/1714/problem/A) | 900 | [C++20 (GCC 13-64)](https://github.com/JANAKIRAM218/Codeforces-Solutions/blob/HEAD/1714/A%20-%20Everyone%20Loves%20to%20Sleep/solution.cpp) |
+| 1933B | [Turtle Math: Fast Three Task](https://codeforces.com/contest/1933/problem/B) | 800 | [C++23 (GCC 14-64, msys2)](https://github.com/JANAKIRAM218/Codeforces-Solutions/blob/HEAD/1933/B%20-%20Turtle%20Math%3A%20Fast%20Three%20Task/solution.cpp) |
 | 2126A | [Only One Digit](https://codeforces.com/contest/2126/problem/A) | 800 | [C++23 (GCC 14-64, msys2)](https://github.com/JANAKIRAM218/Codeforces-Solutions/blob/HEAD/2126/A%20-%20Only%20One%20Digit/solution.cpp) |
+| 2132A | [Homework](https://codeforces.com/contest/2132/problem/A) | 800 | [C++23 (GCC 14-64, msys2)](https://github.com/JANAKIRAM218/Codeforces-Solutions/blob/HEAD/2132/A%20-%20Homework/solution.cpp) |
 
 ### math
 
@@ -50,6 +53,7 @@
 | 742A | [Arpa’s hard exam and Mehrdad’s naive cheat](https://codeforces.com/contest/742/problem/A) | 1000 | [PyPy 3-64](https://github.com/JANAKIRAM218/Codeforces-Solutions/blob/HEAD/742/A%20-%20Arpa%E2%80%99s%20hard%20exam%20and%20Mehrdad%E2%80%99s%20naive%20cheat/solution.txt) |
 | 1617B | [GCD Problem](https://codeforces.com/contest/1617/problem/B) | 900 | [C++20 (GCC 13-64)](https://github.com/JANAKIRAM218/Codeforces-Solutions/blob/HEAD/1617/B%20-%20GCD%20Problem/solution.cpp) |
 | 1714A | [Everyone Loves to Sleep](https://codeforces.com/contest/1714/problem/A) | 900 | [C++20 (GCC 13-64)](https://github.com/JANAKIRAM218/Codeforces-Solutions/blob/HEAD/1714/A%20-%20Everyone%20Loves%20to%20Sleep/solution.cpp) |
+| 1933B | [Turtle Math: Fast Three Task](https://codeforces.com/contest/1933/problem/B) | 800 | [C++23 (GCC 14-64, msys2)](https://github.com/JANAKIRAM218/Codeforces-Solutions/blob/HEAD/1933/B%20-%20Turtle%20Math%3A%20Fast%20Three%20Task/solution.cpp) |
 | 2126A | [Only One Digit](https://codeforces.com/contest/2126/problem/A) | 800 | [C++23 (GCC 14-64, msys2)](https://github.com/JANAKIRAM218/Codeforces-Solutions/blob/HEAD/2126/A%20-%20Only%20One%20Digit/solution.cpp) |
 
 ### number theory
@@ -60,12 +64,14 @@
 | 235A | [LCM Challenge](https://codeforces.com/contest/235/problem/A) | 1600 | [C++20 (GCC 13-64)](https://github.com/JANAKIRAM218/Codeforces-Solutions/blob/HEAD/235/A%20-%20LCM%20Challenge/solution.cpp) |
 | 742A | [Arpa’s hard exam and Mehrdad’s naive cheat](https://codeforces.com/contest/742/problem/A) | 1000 | [PyPy 3-64](https://github.com/JANAKIRAM218/Codeforces-Solutions/blob/HEAD/742/A%20-%20Arpa%E2%80%99s%20hard%20exam%20and%20Mehrdad%E2%80%99s%20naive%20cheat/solution.txt) |
 | 1617B | [GCD Problem](https://codeforces.com/contest/1617/problem/B) | 900 | [C++20 (GCC 13-64)](https://github.com/JANAKIRAM218/Codeforces-Solutions/blob/HEAD/1617/B%20-%20GCD%20Problem/solution.cpp) |
+| 1933B | [Turtle Math: Fast Three Task](https://codeforces.com/contest/1933/problem/B) | 800 | [C++23 (GCC 14-64, msys2)](https://github.com/JANAKIRAM218/Codeforces-Solutions/blob/HEAD/1933/B%20-%20Turtle%20Math%3A%20Fast%20Three%20Task/solution.cpp) |
 
 ### strings
 
 | # | Problem | Difficulty | Solution |
 |---|---------|------------|----------|
 | 118A | [String Task](https://codeforces.com/contest/118/problem/A) | 1000 | [Python 3](https://github.com/JANAKIRAM218/Codeforces-Solutions/blob/HEAD/118/A%20-%20String%20Task/solution.py) |
+| 2132A | [Homework](https://codeforces.com/contest/2132/problem/A) | 800 | [C++23 (GCC 14-64, msys2)](https://github.com/JANAKIRAM218/Codeforces-Solutions/blob/HEAD/2132/A%20-%20Homework/solution.cpp) |
 
 ---
 
