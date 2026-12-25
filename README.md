@@ -6,17 +6,17 @@
 
 | Total Problems | Topics |
 |---|---|
-| 17 | 10 |
+| 19 | 10 |
 
 ---
 
 ## 📂 Topic-Wise Problems
 
-- [brute force](#brute-force) (4)
+- [brute force](#brute-force) (5)
 - [constructive algorithms](#constructive-algorithms) (3)
 - [geometry](#geometry) (1)
 - [greedy](#greedy) (2)
-- [implementation](#implementation) (10)
+- [implementation](#implementation) (12)
 - [math](#math) (8)
 - [number theory](#number-theory) (6)
 - [sortings](#sortings) (1)
@@ -33,6 +33,7 @@
 | 1948A | [Special Characters](https://codeforces.com/contest/1948/problem/A) | 800 | [C++23 (GCC 14-64, msys2)](https://github.com/JANAKIRAM218/Codeforces-Solutions/blob/HEAD/1948/A%20-%20Special%20Characters/solution.cpp) |
 | 2126A | [Only One Digit](https://codeforces.com/contest/2126/problem/A) | 800 | [C++23 (GCC 14-64, msys2)](https://github.com/JANAKIRAM218/Codeforces-Solutions/blob/HEAD/2126/A%20-%20Only%20One%20Digit/solution.cpp) |
 | 2132A | [Homework](https://codeforces.com/contest/2132/problem/A) | 800 | [C++23 (GCC 14-64, msys2)](https://github.com/JANAKIRAM218/Codeforces-Solutions/blob/HEAD/2132/A%20-%20Homework/solution.cpp) |
+| 2305A | [Quiet-Hour Alarm](https://codeforces.com/contest/2305/problem/A) | Unrated | [PyPy 3-64](https://github.com/JANAKIRAM218/Codeforces-Solutions/blob/HEAD/2305/A%20-%20Quiet-Hour%20Alarm/solution.txt) |
 
 ### constructive algorithms
 
@@ -63,12 +64,14 @@
 | 136A | [Presents](https://codeforces.com/contest/136/problem/A) | 800 | [C++23 (GCC 14-64, msys2)](https://github.com/JANAKIRAM218/Codeforces-Solutions/blob/HEAD/136/A%20-%20Presents/solution.cpp) |
 | 451B | [Sort the Array](https://codeforces.com/contest/451/problem/B) | 1300 | [C++23 (GCC 14-64, msys2)](https://github.com/JANAKIRAM218/Codeforces-Solutions/blob/HEAD/451/B%20-%20Sort%20the%20Array/solution.cpp) |
 | 742A | [Arpa’s hard exam and Mehrdad’s naive cheat](https://codeforces.com/contest/742/problem/A) | 1000 | [PyPy 3-64](https://github.com/JANAKIRAM218/Codeforces-Solutions/blob/HEAD/742/A%20-%20Arpa%E2%80%99s%20hard%20exam%20and%20Mehrdad%E2%80%99s%20naive%20cheat/solution.txt) |
+| 999B | [Reversing Encryption](https://codeforces.com/contest/999/problem/B) | 900 | [C++23 (GCC 14-64, msys2)](https://github.com/JANAKIRAM218/Codeforces-Solutions/blob/HEAD/999/B%20-%20Reversing%20Encryption/solution.cpp) |
 | 1714A | [Everyone Loves to Sleep](https://codeforces.com/contest/1714/problem/A) | 900 | [C++20 (GCC 13-64)](https://github.com/JANAKIRAM218/Codeforces-Solutions/blob/HEAD/1714/A%20-%20Everyone%20Loves%20to%20Sleep/solution.cpp) |
 | 1840A | [Cipher Shifer](https://codeforces.com/contest/1840/problem/A) | 800 | [C++23 (GCC 14-64, msys2)](https://github.com/JANAKIRAM218/Codeforces-Solutions/blob/HEAD/1840/A%20-%20Cipher%20Shifer/solution.cpp) |
 | 1933B | [Turtle Math: Fast Three Task](https://codeforces.com/contest/1933/problem/B) | 800 | [C++23 (GCC 14-64, msys2)](https://github.com/JANAKIRAM218/Codeforces-Solutions/blob/HEAD/1933/B%20-%20Turtle%20Math%3A%20Fast%20Three%20Task/solution.cpp) |
 | 2126A | [Only One Digit](https://codeforces.com/contest/2126/problem/A) | 800 | [C++23 (GCC 14-64, msys2)](https://github.com/JANAKIRAM218/Codeforces-Solutions/blob/HEAD/2126/A%20-%20Only%20One%20Digit/solution.cpp) |
 | 2132A | [Homework](https://codeforces.com/contest/2132/problem/A) | 800 | [C++23 (GCC 14-64, msys2)](https://github.com/JANAKIRAM218/Codeforces-Solutions/blob/HEAD/2132/A%20-%20Homework/solution.cpp) |
 | 2134A | [Painting With Two Colors](https://codeforces.com/contest/2134/problem/A) | 800 | [C++23 (GCC 14-64, msys2)](https://github.com/JANAKIRAM218/Codeforces-Solutions/blob/HEAD/2134/A%20-%20Painting%20With%20Two%20Colors/solution.cpp) |
+| 2305A | [Quiet-Hour Alarm](https://codeforces.com/contest/2305/problem/A) | Unrated | [PyPy 3-64](https://github.com/JANAKIRAM218/Codeforces-Solutions/blob/HEAD/2305/A%20-%20Quiet-Hour%20Alarm/solution.txt) |
 
 ### math
 
